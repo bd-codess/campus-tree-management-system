@@ -3,19 +3,23 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": {"dev": "vite", "build": "vite build", "preview": "vite preview"},
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "@vitejs/plugin-react": "latest",
-    "vite": "latest",
-    "typescript": "latest",
+    "jspdf": "latest",
+    "jspdf-autotable": "latest",
+    "leaflet": "latest",
+    "lucide-react": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "lucide-react": "latest",
-    "recharts": "latest",
     "react-leaflet": "latest",
-    "leaflet": "latest",
-    "jspdf": "latest",
-    "jspdf-autotable": "latest"
-  },
-  "devDependencies": {}
+    "recharts": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  }
 }
